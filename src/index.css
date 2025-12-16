@@ -1,0 +1,16 @@
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  /* Ein schöner dunkler Verlauf (Nachthimmel) */
+  background: linear-gradient(to bottom, #0f2027, #203a43, #2c5364);
+  /* Damit der Hintergrund immer mindestens den ganzen Screen füllt */
+  min-height: 100vh;
+  /* Eine hübsche Schriftart statt Times New Roman */
+  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  color: white;
+  overflow-x: hidden; /* Verhindert horizontales Scrollen durch Animationen */
+}
